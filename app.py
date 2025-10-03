@@ -37,7 +37,7 @@ def show_htmlinfo():
 @app.route('/appinfo/appinfo')
 def AppInfo():
     appio = {
-        'app_id':'25.1001',
+        'app_id':'25563.22',
         'app_name': 'Flask'
     }
     return render_template('home.html', AppInfo=appio)
